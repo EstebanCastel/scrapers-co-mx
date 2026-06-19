@@ -1,0 +1,13 @@
+scrapling==0.4.9
+patchright==1.60.1
+playwright==1.60.0
+browserforge>=1.2.4
+curl_cffi>=0.15.0
+openpyxl>=3.1.0
+msgspec>=0.21.0
+lxml>=6.0.0
+orjson>=3.11.0
+cssselect>=1.2.0
+w3lib>=2.0.0
+tld>=0.13
+typing_extensions>=4.0.0

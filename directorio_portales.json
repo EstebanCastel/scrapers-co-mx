@@ -1,0 +1,70 @@
+{
+  "Latinoamerica": {
+    "México": [
+      {
+        "nombre": "Inmuebles24",
+        "dominio": "inmuebles24.com",
+        "modulo": "mx_inmuebles24",
+        "estado": "construido"
+      },
+      {
+        "nombre": "Lamudi",
+        "dominio": "lamudi.com.mx",
+        "modulo": "mx_lamudi",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Casas y Terrenos",
+        "dominio": "casasyterrenos.com",
+        "modulo": "mx_casasyterrenos",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Vivanuncios",
+        "dominio": "vivanuncios.com.mx",
+        "modulo": "mx_vivanuncios",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Mudafy (reemplazo de Propiedades.com)",
+        "dominio": "mudafy.com.mx",
+        "modulo": "mx_propiedades",
+        "estado": "construido",
+        "nota": "propiedades.com bloqueado por challenge F5; reemplazado por mudafy.com.mx (con telefono)"
+      }
+    ],
+    "Colombia": [
+      {
+        "nombre": "Metrocuadrado",
+        "dominio": "metrocuadrado.com",
+        "modulo": "co_metrocuadrado",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Ciencuadras",
+        "dominio": "ciencuadras.com",
+        "modulo": "co_ciencuadras",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Properati",
+        "dominio": "properati.com.co",
+        "modulo": "co_properati",
+        "estado": "pendiente"
+      },
+      {
+        "nombre": "Metrocuadrado (reemplazo de Fincaraíz)",
+        "dominio": "metrocuadrado.com",
+        "modulo": "co_fincaraiz",
+        "estado": "reemplazado",
+        "nota": "Fincaraíz (InfoCasas) oculta el teléfono tras lead-gate: owner.masked_phone llega como '+5731' (+57 + 2 dígitos) y whatsapp_phone es null; los botones sólo disparan píxeles de HubSpot. Módulo reapuntado a metrocuadrado.com, que expone contactPhone embebido en self.__next_f sin lead-gate. Validado 6/6 con teléfono (venta+arriendo)."
+      },
+      {
+        "nombre": "Mercado Libre Inmuebles",
+        "dominio": "inmuebles.mercadolibre.com.co",
+        "modulo": "co_mercadolibre",
+        "estado": "pendiente"
+      }
+    ]
+  }
+}

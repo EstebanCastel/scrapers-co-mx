@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Estado y salida del scraping (datos generados)
+estado/*
+!estado/.gitkeep
+salida/*
+!salida/.gitkeep
+*.jsonl
+*.xlsx
+*.csv
+
+# OS / editores
+.DS_Store
+.idea/
+.vscode/
